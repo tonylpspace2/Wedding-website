@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Mansalva&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Forum&display=swap');
+
+
+@import "tailwindcss";
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@theme {
+  /* Taupe*/
+  --color-taupe: #463f3a;
+  --color-taupe-100: #0e0d0c;
+  --color-taupe-200: #1c1917;
+  --color-taupe-300: #2a2623;
+  --color-taupe-400: #38322e;
+  --color-taupe-500: #463f3a;
+  --color-taupe-600: #6f645d;
+  --color-taupe-700: #978b82;
+  --color-taupe-800: #b9b1ac;
+  --color-taupe-900: #dcd8d5;
+
+  /* Grey Olive Palette */
+  --color-grey-olive: #8a817c;
+  --color-grey-olive-100: #1c1a18;
+  --color-grey-olive-200: #373331;
+  --color-grey-olive-300: #534d49;
+  --color-grey-olive-400: #6e6662;
+  --color-grey-olive-500: #8a817c;
+  --color-grey-olive-600: #a19995;
+  --color-grey-olive-700: #b9b3b0;
+  --color-grey-olive-800: #d0ccca;
+  --color-grey-olive-900: #e8e6e5;
+
+  /* Silver Palette */
+  --color-silver: #bcb8b1;
+  --color-silver-100: #282622;
+  --color-silver-200: #4f4b44;
+  --color-silver-300: #777165;
+  --color-silver-400: #9c958a;
+  --color-silver-500: #bcb8b1;
+  --color-silver-600: #cac7c1;
+  --color-silver-700: #d8d5d1;
+  --color-silver-800: #e5e3e0;
+  --color-silver-900: #f2f1f0;
+
+  /* Parchment Palette */
+  --color-parchment: #f4f3ee;
+  --color-parchment-100: #3b3726;
+  --color-parchment-200: #756e4d;
+  --color-parchment-300: #a8a17a;
+  --color-parchment-400: #cfcab5;
+  --color-parchment-500: #f4f3ee;
+  --color-parchment-600: #f7f6f3;
+  --color-parchment-700: #f9f8f6;
+  --color-parchment-800: #fbfbf9;
+  --color-parchment-900: #fdfdfc;
+
+  /* Powder Blush Palette */
+  --color-powder-blush: #e0afa0;
+  --color-powder-blush-100: #3a1c13;
+  --color-powder-blush-200: #743825;
+  --color-powder-blush-300: #ad5438;
+  --color-powder-blush-400: #cd7d65;
+  --color-powder-blush-500: #e0afa0;
+  --color-powder-blush-600: #e6beb2;
+  --color-powder-blush-700: #eccec5;
+  --color-powder-blush-800: #f3dfd8;
+  --color-powder-blush-900: #f9efec;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
